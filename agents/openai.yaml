@@ -1,0 +1,4 @@
+interface:
+  display_name: "TAAC Angel Platform"
+  short_description: "Upload training jobs, publish checkpoints, and submit infer-package evaluations safely."
+  default_prompt: "Use $taac-angel-upload to upload a TAAC experiment, start training, publish a trained checkpoint, or submit an infer package for evaluation."
